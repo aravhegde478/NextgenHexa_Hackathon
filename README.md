@@ -3,6 +3,8 @@
 
 AI-Powered Disaster Response & Resource Coordination Platform
 
+* Note - To run the file and the code, streamlit and streamlit-folium needs to be installed via the terminal with "pip install streamlit streamlit-folium". Before running please ensure all the necessary things have been installed on python using the terminal.
+
 CrisisFlow is an intelligent disaster response platform designed to help emergency response teams analyze incidents, prioritize emergencies, and coordinate available resources efficiently.
 
 During disasters, responders may receive a large number of emergency reports at the same time. CrisisFlow helps organize this information and supports faster decision-making through AI-assisted incident analysis and resource allocation.
@@ -87,7 +89,6 @@ Organizes incidents based on their reported locations to improve situational awa
 * AI API / AI Models – Incident analysis and prioritization
 * SQLite / Database – Incident and resource data management
 * Git & GitHub – Version control and collaboration
-
 ⸻
 
 🧩 Project Architecture
